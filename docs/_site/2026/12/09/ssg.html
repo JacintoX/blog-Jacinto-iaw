@@ -1,0 +1,198 @@
+<h1 id="generadores-de-sitios-estáticos-ssg">Generadores de sitios estáticos (SSG)</h1>
+
+<blockquote>
+  <p><strong>Autor:</strong> Jacinto Rodríguez<br />
+<strong>Actividad:</strong> CMS, SSG y Markdown</p>
+</blockquote>
+
+<p>← <a href="cms.md">Volver a cms.md</a></p>
+
+<hr />
+
+<h2 id="índice">Índice</h2>
+
+<ol>
+  <li><a href="#qué-es-un-ssg">¿Qué es un SSG?</a></li>
+  <li><a href="#archivos-de-partida">Archivos de partida</a></li>
+  <li><a href="#cómo-funciona">¿Cómo funciona?</a></li>
+  <li><a href="#ventajas-e-inconvenientes">Ventajas e inconvenientes</a></li>
+  <li><a href="#comparativa-jekyll-hugo-y-astro">Comparativa: Jekyll, Hugo y Astro</a></li>
+  <li><a href="#vídeo-explicativo">Vídeo explicativo</a></li>
+</ol>
+
+<hr />
+
+<h2 id="qué-es-un-ssg">¿Qué es un SSG?</h2>
+
+<p>Un <strong>generador de sitios estáticos</strong> o <strong><em>SSG</em></strong> (<em>Static Site Generator</em>) es una herramienta que automatiza la creación de sitios web a partir de archivos de contenido, plantillas y archivos de configuración, y crea los archivos HTML por nosotros.</p>
+
+<blockquote>
+  <p>En resumen: nosotros preparamos el contenido y las plantillas, y el SSG genera las páginas HTML finales.</p>
+</blockquote>
+
+<h3 id="para-qué-sirve">¿Para qué sirve?</h3>
+
+<p>Facilita la administración de una web y su contenido. Solo tenemos que cambiar el <strong>contenido</strong>, ya que la plantilla mantiene un diseño uniforme y el SSG se encarga de aplicar los cambios a toda la web.</p>
+
+<h2 id="archivos-de-partida">Archivos de partida</h2>
+
+<p>Para usar un SSG necesitamos tres cosas diferenciadas:</p>
+
+<ol>
+  <li><strong>Contenido</strong>
+    <ul>
+      <li>Normalmente en Markdown (<code class="language-plaintext highlighter-rouge">.md</code>), un formato de texto que permite escribir sin preocuparse de las etiquetas HTML.</li>
+    </ul>
+  </li>
+  <li><strong>Plantillas</strong>
+    <ul>
+      <li>Definen la estructura de la página. Son como un <em>molde</em>: siempre la misma estructura, pero con distinto contenido.</li>
+    </ul>
+  </li>
+  <li><strong>Configuración</strong>
+    <ul>
+      <li>Datos generales del sitio: título, idioma, URL, etc.</li>
+    </ul>
+  </li>
+</ol>
+
+<blockquote>
+  <p>💡 Si tuviésemos <strong>500 archivos HTML</strong> escritos a mano y quisiéramos cambiar el pie de página, tendríamos que editar los 500. Con una plantilla, se cambia <strong>en un solo sitio</strong>.</p>
+</blockquote>
+
+<p>Ejemplo de archivo de contenido en Markdown con su cabecera de configuración (<em>front matter</em>):</p>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
+<span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Mi</span><span class="nv"> </span><span class="s">primera</span><span class="nv"> </span><span class="s">entrada"</span>
+<span class="na">date</span><span class="pi">:</span> <span class="s">2026-10-05</span>
+<span class="na">layout</span><span class="pi">:</span> <span class="s">post</span>
+<span class="nn">---</span>
+
+<span class="gh"># Hola mundo</span>
+
+Este es el contenido de <span class="gs">**mi entrada**</span>.
+</code></pre></div></div>
+
+<h2 id="cómo-funciona">¿Cómo funciona?</h2>
+
+<p>El generador lee el contenido y las plantillas, los <strong>combina</strong> y crea los archivos que el navegador puede interpretar.</p>
+
+<p><img src="img/proceso_ssg.png" alt="Funcionamiento de un SSG" /></p>
+
+<h3 id="en-qué-momento-se-genera-el-html">¿En qué momento se genera el HTML?</h3>
+
+<p>El HTML se genera <strong>previamente</strong>, durante el proceso de <em>build</em>. Cuando el usuario visita la página, el servidor solo entrega el archivo HTML que ya estaba creado.</p>
+
+<h2 id="ventajas-e-inconvenientes">Ventajas e inconvenientes</h2>
+
+<p>Frente a crear y mantener una web directamente con HTML:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">✅ Ventajas</th>
+      <th style="text-align: left">❌ Inconvenientes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Fácil mantenimiento de sitios con muchas páginas</td>
+      <td style="text-align: left">Complejidad innecesaria para sitios pequeños</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Separa contenido y diseño</td>
+      <td style="text-align: left">Cada cambio exige volver a generar el sitio</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Reutiliza componentes y automatiza tareas</td>
+      <td style="text-align: left">Las funciones dinámicas requieren tecnologías adicionales</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Compatible con control de versiones (Git)</td>
+      <td style="text-align: left">Requiere conocimientos técnicos básicos</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Muy rápido y menos expuesto a ataques</td>
+      <td style="text-align: left"> </td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="comparativa-jekyll-hugo-y-astro">Comparativa: Jekyll, Hugo y Astro</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Aspecto</th>
+      <th style="text-align: center">Jekyll</th>
+      <th style="text-align: center">Hugo</th>
+      <th style="text-align: center">Astro</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Lenguaje principal</td>
+      <td style="text-align: center">Ruby</td>
+      <td style="text-align: center">Go</td>
+      <td style="text-align: center">JavaScript / TypeScript (Node.js)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Formato del contenido</td>
+      <td style="text-align: center">Markdown + HTML</td>
+      <td style="text-align: center">Markdown + HTML/plantillas</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">.astro</code>, Markdown/MDX + HTML</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Instalación</td>
+      <td style="text-align: center">Ruby + Jekyll y dependencias</td>
+      <td style="text-align: center">Un único ejecutable (p. ej., con <code class="language-plaintext highlighter-rouge">winget</code>)</td>
+      <td style="text-align: center">Proyecto Node.js (npm)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Funcionamiento básico</td>
+      <td style="text-align: center">Contenido + plantilla → HTML</td>
+      <td style="text-align: center">Contenido + plantilla → HTML</td>
+      <td style="text-align: center">Contenido + plantilla → HTML; admite renderizado bajo demanda</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Usos habituales</td>
+      <td style="text-align: center">Blogs, documentación</td>
+      <td style="text-align: center">Blogs, documentación, sitios grandes</td>
+      <td style="text-align: center">Blogs, portfolios, documentación, webs modernas</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Ventajas</td>
+      <td style="text-align: center">Maduro y sencillo</td>
+      <td style="text-align: center">Generación muy rápida, ejecutable independiente</td>
+      <td style="text-align: center">Flexible, componentes e integraciones modernas</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Inconvenientes</td>
+      <td style="text-align: center">Depende de tener Ruby instalado</td>
+      <td style="text-align: center">Sistema de plantillas propio que hay que aprender</td>
+      <td style="text-align: center">Más conceptos de JavaScript</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">¿GitHub Pages?</td>
+      <td style="text-align: center">Sí</td>
+      <td style="text-align: center">Sí</td>
+      <td style="text-align: center">Sí</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="conclusiones">Conclusiones</h3>
+
+<ul>
+  <li><strong>Jekyll</strong>: buena opción si se quiere algo <em>clásico</em> y con integración directa en GitHub Pages.</li>
+  <li><strong>Hugo</strong>: ideal cuando la <strong>velocidad</strong> de generación es importante o el sitio es muy grande.</li>
+  <li><strong>Astro</strong>: la más <em>moderna</em>; recomendable si ya se conoce JavaScript.</li>
+</ul>
+
+<h2 id="vídeo-explicativo">Vídeo explicativo</h2>
+
+<p>Vídeo de menos de 5 minutos: <a href="https://www.youtube.com/watch?v=0RKpf3rK57I">Hugo in 100 Seconds</a></p>
+
+<p><a href="https://www.youtube.com/watch?v=0RKpf3rK57I"><img src="https://img.youtube.com/vi/0RKpf3rK57I/0.jpg" alt="Vídeo: Hugo in 100 Seconds" /></a></p>
+
+<hr />

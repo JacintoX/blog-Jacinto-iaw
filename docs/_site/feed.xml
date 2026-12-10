@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://0.0.0.0:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://0.0.0.0:4000/" rel="alternate" type="text/html" /><updated>2026-12-10T18:15:30+00:00</updated><id>http://0.0.0.0:4000/feed.xml</id><title type="html">Your awesome title</title><subtitle>Write an awesome description for your new site here. You can edit this line in _config.yml. It will appear in your document head meta (for Google search results) and in your feed.xml site description.</subtitle><entry><title type="html">Welcome to Jekyll!</title><link href="http://0.0.0.0:4000/jekyll/update/2026/12/10/welcome-to-jekyll.html" rel="alternate" type="text/html" title="Welcome to Jekyll!" /><published>2026-12-10T18:12:20+00:00</published><updated>2026-12-10T18:12:20+00:00</updated><id>http://0.0.0.0:4000/jekyll/update/2026/12/10/welcome-to-jekyll</id><content type="html" xml:base="http://0.0.0.0:4000/jekyll/update/2026/12/10/welcome-to-jekyll.html"><![CDATA[<p>You’ll find this post in your <code class="language-plaintext highlighter-rouge">_posts</code> directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run <code class="language-plaintext highlighter-rouge">jekyll serve</code>, which launches a web server and auto-regenerates your site when a file is updated.</p>
+
+<p>To add new posts, simply add a file in the <code class="language-plaintext highlighter-rouge">_posts</code> directory that follows the convention <code class="language-plaintext highlighter-rouge">YYYY-MM-DD-name-of-post.ext</code> and includes the necessary front matter. Take a look at the source for this post to get an idea about how it works.</p>
+
+<p>Jekyll also offers powerful support for code snippets:</p>
+
+<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="k">def</span> <span class="nf">print_hi</span><span class="p">(</span><span class="nb">name</span><span class="p">)</span>
+  <span class="nb">puts</span> <span class="s2">"Hi, </span><span class="si">#{</span><span class="nb">name</span><span class="si">}</span><span class="s2">"</span>
+<span class="k">end</span>
+<span class="n">print_hi</span><span class="p">(</span><span class="s1">'Tom'</span><span class="p">)</span>
+<span class="c1">#=&gt; prints 'Hi, Tom' to STDOUT.</span></code></pre></figure>
+
+<p>Check out the <a href="https://jekyllrb.com/docs/home">Jekyll docs</a> for more info on how to get the most out of Jekyll. File all bugs/feature requests at <a href="https://github.com/jekyll/jekyll">Jekyll’s GitHub repo</a>. If you have questions, you can ask them on <a href="https://talk.jekyllrb.com/">Jekyll Talk</a>.</p>]]></content><author><name></name></author><category term="jekyll" /><category term="update" /><summary type="html"><![CDATA[You’ll find this post in your _posts directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run jekyll serve, which launches a web server and auto-regenerates your site when a file is updated.]]></summary></entry><entry><title type="html">Cms</title><link href="http://0.0.0.0:4000/2026/12/09/cms.html" rel="alternate" type="text/html" title="Cms" /><published>2026-12-09T00:00:00+00:00</published><updated>2026-12-09T00:00:00+00:00</updated><id>http://0.0.0.0:4000/2026/12/09/cms</id><content type="html" xml:base="http://0.0.0.0:4000/2026/12/09/cms.html"><![CDATA[<h1 id="gestores-de-contenido-cms">Gestores de contenido (CMS)</h1>
+
+<blockquote>
+  <p><strong>Autor:</strong> Jacinto Rodríguez<br />
+<strong>Actividad:</strong> CMS, SSG y Markdown</p>
+</blockquote>
+
+<hr />
+
+<h2 id="índice">Índice</h2>
+
+<ol>
+  <li><a href="#qué-es-un-cms">¿Qué es un CMS?</a></li>
+  <li><a href="#cómo-funciona">¿Cómo funciona?</a></li>
+  <li><a href="#ventajas-e-inconvenientes">Ventajas e inconvenientes</a></li>
+  <li><a href="#tipos-de-cms-y-ejemplos">Tipos de CMS y ejemplos</a></li>
+  <li><a href="#los-cms-más-usados">Los CMS más usados</a></li>
+  <li><a href="#cms-dinámico-frente-a-ssg">CMS dinámico frente a SSG</a></li>
+  <li><a href="#vídeo-explicativo">Vídeo explicativo</a></li>
+</ol>
+
+<hr />
+
+<h2 id="qué-es-un-cms">¿Qué es un CMS?</h2>
+
+<p><strong>CMS</strong> significa <em>Content Management System</em>, es decir, <strong><em>Sistema de Gestión de Contenidos</em></strong>.</p>
+
+<p>Es un software que permite <strong>crear, modificar, organizar y publicar</strong> contenido en una web mediante una <em>interfaz de administración</em>, sin necesidad de escribir el código HTML directamente.</p>
+
+<h3 id="para-qué-sirve">¿Para qué sirve?</h3>
+
+<p>Sirve para administrar una web y su contenido de una manera más sencilla: el CMS se encarga de gestionar todo ese contenido por nosotros.</p>
+
+<h2 id="cómo-funciona">¿Cómo funciona?</h2>
+
+<p>Los contenidos son lo que queremos mostrar a los visitantes. El proceso habitual es:</p>
+
+<ol>
+  <li>Escribimos el <strong>título</strong> y el <strong>texto</strong>.</li>
+  <li>Añadimos una imagen.</li>
+  <li>Pulsamos el botón <code class="language-plaintext highlighter-rouge">Publicar</code>.</li>
+  <li>El CMS:
+    <ul>
+      <li>guarda la información en una <strong>base de datos</strong>,</li>
+      <li>y la muestra en la web cuando alguien la visita.</li>
+    </ul>
+  </li>
+</ol>
+
+<p>Además de crearlos, desde el panel también se pueden:</p>
+
+<ul>
+  <li>Modificar</li>
+  <li>Organizar</li>
+  <li>Publicar</li>
+  <li>Eliminar</li>
+</ul>
+
+<p><img src="img/proceso_cms.png" alt="Funcionamiento de un CMS dinámico" /></p>
+
+<p>De forma muy simplificada, lo que hace un CMS como WordPress cuando llega una visita se parece a esto (pseudocódigo en PHP):</p>
+
+<div class="language-php highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">&lt;?php</span>
+<span class="c1">// El HTML se genera en el momento de la petición</span>
+<span class="nv">$entrada</span> <span class="o">=</span> <span class="nv">$db</span><span class="o">-&gt;</span><span class="nf">query</span><span class="p">(</span><span class="s2">"SELECT titulo, texto FROM entradas WHERE id = 1"</span><span class="p">);</span>
+<span class="k">echo</span> <span class="s2">"&lt;h1&gt;"</span> <span class="mf">.</span> <span class="nv">$entrada</span><span class="p">[</span><span class="s1">'titulo'</span><span class="p">]</span> <span class="mf">.</span> <span class="s2">"&lt;/h1&gt;"</span><span class="p">;</span>
+<span class="k">echo</span> <span class="s2">"&lt;p&gt;"</span> <span class="mf">.</span> <span class="nv">$entrada</span><span class="p">[</span><span class="s1">'texto'</span><span class="p">]</span> <span class="mf">.</span> <span class="s2">"&lt;/p&gt;"</span><span class="p">;</span>
+<span class="cp">?&gt;</span>
+</code></pre></div></div>
+
+<h2 id="ventajas-e-inconvenientes">Ventajas e inconvenientes</h2>
+
+<h3 id="ventajas">Ventajas</h3>
+
+<ul>
+  <li><strong>Velocidad</strong> de desarrollo y mantenimiento.</li>
+  <li>Muchos son de <strong>código abierto</strong>.</li>
+  <li>Funcionalidades avanzadas: formularios, mapas, calendario de eventos, etc.</li>
+  <li>Fáciles de usar para personas con poca o ninguna habilidad técnica.</li>
+  <li>Reducen costes: cuando los usuarios aprenden a usarlo, se desenvuelven solos y se necesita menos asistencia técnica.</li>
+  <li>Disponen de una gran comunidad, que les da <em>robustez</em> y <em>fiabilidad</em>.</li>
+</ul>
+
+<h3 id="inconvenientes">Inconvenientes</h3>
+
+<ul>
+  <li><strong>Costes de implementación</strong> para adaptarlo a las necesidades del usuario (plugins, temas, etc.).</li>
+  <li>Consumo de <strong>recursos del servidor</strong>, que en casos extremos puede provocar su caída.</li>
+  <li>Si los usuarios no aprenden los conceptos básicos del CMS, su uso no es eficiente y puede hacer falta contratar ayuda técnica.</li>
+  <li><strong>Mantenimiento:</strong> si no se actualiza periódicamente, pueden aparecer graves vulnerabilidades de seguridad.</li>
+  <li><strong>Soporte técnico:</strong> en plataformas mantenidas por la comunidad hay que confiar en foros y documentación.</li>
+</ul>
+
+<h2 id="tipos-de-cms-y-ejemplos">Tipos de CMS y ejemplos</h2>
+
+<p>Los CMS se clasifican según su <strong>propósito</strong>, su <strong>licencia</strong> y su <strong>arquitectura</strong>.</p>
+
+<h3 id="según-su-propósito">Según su propósito</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Propósito</th>
+      <th style="text-align: left">Descripción</th>
+      <th style="text-align: left">Ejemplos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">General</td>
+      <td style="text-align: left">Priorizan la facilidad para publicar texto, imágenes y vídeo</td>
+      <td style="text-align: left">WordPress, Joomla, Drupal</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Comercio electrónico</td>
+      <td style="text-align: left">Tiendas online con pasarela de pago, inventario, envíos y carrito</td>
+      <td style="text-align: left">Shopify, PrestaShop, Magento/Adobe Commerce</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Educación</td>
+      <td style="text-align: left">Cursos online, alumnos, calificaciones y material</td>
+      <td style="text-align: left">Moodle</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Foros y comunidades</td>
+      <td style="text-align: left">Hilos de discusión, perfiles, reputación y moderación</td>
+      <td style="text-align: left">Discourse, phpBB</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="según-su-arquitectura">Según su arquitectura</h3>
+
+<h4 id="monolítico-tradicional-o-acoplado">Monolítico (tradicional o acoplado)</h4>
+
+<p>Une el <em>backend</em> y el <em>frontend</em> en un solo sistema. Ejemplos: <strong>WordPress</strong>, <strong>Joomla</strong>, <strong>Drupal</strong>.</p>
+
+<h4 id="desacoplado">Desacoplado</h4>
+
+<p>Separa el <em>backend</em> del <em>frontend</em>, pero incluye una capa de presentación predeterminada. Ejemplos: <strong>Magnolia</strong>, <strong>Drupal desacoplado</strong> (por ejemplo, con Acquia).</p>
+
+<h4 id="headless">Headless</h4>
+
+<p>Elimina por completo la capa visual: solo almacena la información de forma estructurada y la distribuye mediante <strong>APIs</strong> a cualquier dispositivo. Ejemplos: <strong>Strapi</strong>, <strong>Sanity</strong>, <strong>Contentful</strong>.</p>
+
+<h5 id="resumen-de-arquitecturas">Resumen de arquitecturas</h5>
+
+<ul class="task-list">
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" checked="checked" />Monolítico → backend + frontend juntos</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" checked="checked" />Desacoplado → separados, con frontend incluido</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" checked="checked" />Headless → solo backend + API</li>
+</ul>
+
+<h2 id="los-cms-más-usados">Los CMS más usados</h2>
+
+<p>Según <strong>W3Techs</strong>[^1], consultado el 16 de septiembre de 2026, el top 5 de CMS a nivel mundial es:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Puesto</th>
+      <th style="text-align: left">CMS</th>
+      <th style="text-align: right">Cuota</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">1</td>
+      <td style="text-align: left">WordPress</td>
+      <td style="text-align: right">58,8 %</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">2</td>
+      <td style="text-align: left">Shopify</td>
+      <td style="text-align: right">7,8 %</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">3</td>
+      <td style="text-align: left">Wix</td>
+      <td style="text-align: right">6,2 %</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">4</td>
+      <td style="text-align: left">Squarespace</td>
+      <td style="text-align: right">3,5 %</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">5</td>
+      <td style="text-align: left">Joomla</td>
+      <td style="text-align: right">1,6 %</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><img src="img/cuota_cms.png" alt="Top 5 CMS más usados" /></p>
+
+<h2 id="cms-dinámico-frente-a-ssg">CMS dinámico frente a SSG</h2>
+
+<p>La gran diferencia es <strong>cuándo se genera el HTML</strong>: en un SSG ya está creado antes de recibir las visitas; en un CMS dinámico se genera cuando llega la petición.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Aspecto</th>
+      <th style="text-align: left">CMS dinámico</th>
+      <th style="text-align: left">Generador estático</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Forma de crear contenidos</strong></td>
+      <td style="text-align: left">Desde un panel web: se escribe el título y el texto, se añaden imágenes y se pulsa «Publicar»</td>
+      <td style="text-align: left">Escribiendo archivos de texto (normalmente Markdown) que se combinan con plantillas</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Base de datos</strong></td>
+      <td style="text-align: left">Sí, el contenido se guarda en una base de datos (por ejemplo, MySQL)</td>
+      <td style="text-align: left">No, el contenido está en archivos</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Generación del HTML</strong></td>
+      <td style="text-align: left">En el momento de la petición, cada vez que alguien visita la página</td>
+      <td style="text-align: left">Antes de las visitas, durante el proceso de <em>build</em></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Servidor necesario</strong></td>
+      <td style="text-align: left">Servidor que ejecute el CMS (por ejemplo, PHP) y la base de datos</td>
+      <td style="text-align: left">Solo un servidor o <em>hosting</em> que entregue archivos estáticos</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Panel de administración</strong></td>
+      <td style="text-align: left">Sí, viene incluido</td>
+      <td style="text-align: left">No de serie; se trabaja con archivos y un editor de código</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Conocimientos técnicos</strong></td>
+      <td style="text-align: left">Bajos; pensado para usuarios sin experiencia técnica</td>
+      <td style="text-align: left">Medios: Markdown, terminal, plantillas y Git</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Seguridad</strong></td>
+      <td style="text-align: left">Más expuesto (base de datos, plugins, panel de acceso); necesita actualizaciones frecuentes</td>
+      <td style="text-align: left">Menos superficie de ataque, porque no hay base de datos ni código ejecutándose en el servidor</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Rendimiento</strong></td>
+      <td style="text-align: left">Depende del servidor, ya que cada visita genera la página (mejora con caché)</td>
+      <td style="text-align: left">Muy alto, porque se entregan archivos ya creados</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Actualización del contenido</strong></td>
+      <td style="text-align: left">Inmediata desde el panel</td>
+      <td style="text-align: left">Hay que editar el archivo, volver a generar el sitio y publicarlo</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Publicación</strong></td>
+      <td style="text-align: left">Instalando el CMS en un <em>hosting</em> con PHP y base de datos</td>
+      <td style="text-align: left">Subiendo los archivos generados a un <em>hosting</em> estático (GitHub Pages, Netlify…)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Ejemplos</strong></td>
+      <td style="text-align: left">WordPress, Joomla, Drupal</td>
+      <td style="text-align: left">Jekyll, Hugo, Astro</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Puedes ver la explicación completa de los generadores de sitios estáticos en el documento <a href="ssg.md">ssg.md</a>.</p>
+
+<h2 id="vídeo-explicativo">Vídeo explicativo</h2>
+
+<p>Vídeo de menos de 5 minutos: <a href="https://www.youtube.com/watch?v=sSh5AAmItN0">Qué es un CMS y para qué sirve (Explicado en 2 minutos)</a></p>
+
+<p><a href="https://www.youtube.com/watch?v=sSh5AAmItN0"><img src="https://img.youtube.com/vi/sSh5AAmItN0/0.jpg" alt="Vídeo: Qué es un CMS" /></a></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Gestores de contenido (CMS) Autor: Jacinto Rodríguez Actividad: CMS, SSG y Markdown Índice ¿Qué es un CMS? ¿Cómo funciona? Ventajas e inconvenientes Tipos de CMS y ejemplos Los CMS más usados CMS dinámico frente a SSG Vídeo explicativo ¿Qué es un CMS? CMS significa Content Management System, es decir, Sistema de Gestión de Contenidos. Es un software que permite crear, modificar, organizar y publicar contenido en una web mediante una interfaz de administración, sin necesidad de escribir el código HTML directamente. ¿Para qué sirve? Sirve para administrar una web y su contenido de una manera más sencilla: el CMS se encarga de gestionar todo ese contenido por nosotros. ¿Cómo funciona? Los contenidos son lo que queremos mostrar a los visitantes. El proceso habitual es: Escribimos el título y el texto. Añadimos una imagen. Pulsamos el botón Publicar. El CMS: guarda la información en una base de datos, y la muestra en la web cuando alguien la visita. Además de crearlos, desde el panel también se pueden: Modificar Organizar Publicar Eliminar De forma muy simplificada, lo que hace un CMS como WordPress cuando llega una visita se parece a esto (pseudocódigo en PHP): &lt;?php // El HTML se genera en el momento de la petición $entrada = $db-&gt;query("SELECT titulo, texto FROM entradas WHERE id = 1"); echo "&lt;h1&gt;" . $entrada['titulo'] . "&lt;/h1&gt;"; echo "&lt;p&gt;" . $entrada['texto'] . "&lt;/p&gt;"; ?&gt; Ventajas e inconvenientes Ventajas Velocidad de desarrollo y mantenimiento. Muchos son de código abierto. Funcionalidades avanzadas: formularios, mapas, calendario de eventos, etc. Fáciles de usar para personas con poca o ninguna habilidad técnica. Reducen costes: cuando los usuarios aprenden a usarlo, se desenvuelven solos y se necesita menos asistencia técnica. Disponen de una gran comunidad, que les da robustez y fiabilidad. Inconvenientes Costes de implementación para adaptarlo a las necesidades del usuario (plugins, temas, etc.). Consumo de recursos del servidor, que en casos extremos puede provocar su caída. Si los usuarios no aprenden los conceptos básicos del CMS, su uso no es eficiente y puede hacer falta contratar ayuda técnica. Mantenimiento: si no se actualiza periódicamente, pueden aparecer graves vulnerabilidades de seguridad. Soporte técnico: en plataformas mantenidas por la comunidad hay que confiar en foros y documentación. Tipos de CMS y ejemplos Los CMS se clasifican según su propósito, su licencia y su arquitectura. Según su propósito Propósito Descripción Ejemplos General Priorizan la facilidad para publicar texto, imágenes y vídeo WordPress, Joomla, Drupal Comercio electrónico Tiendas online con pasarela de pago, inventario, envíos y carrito Shopify, PrestaShop, Magento/Adobe Commerce Educación Cursos online, alumnos, calificaciones y material Moodle Foros y comunidades Hilos de discusión, perfiles, reputación y moderación Discourse, phpBB Según su arquitectura Monolítico (tradicional o acoplado) Une el backend y el frontend en un solo sistema. Ejemplos: WordPress, Joomla, Drupal. Desacoplado Separa el backend del frontend, pero incluye una capa de presentación predeterminada. Ejemplos: Magnolia, Drupal desacoplado (por ejemplo, con Acquia). Headless Elimina por completo la capa visual: solo almacena la información de forma estructurada y la distribuye mediante APIs a cualquier dispositivo. Ejemplos: Strapi, Sanity, Contentful. Resumen de arquitecturas Monolítico → backend + frontend juntos Desacoplado → separados, con frontend incluido Headless → solo backend + API Los CMS más usados Según W3Techs[^1], consultado el 16 de septiembre de 2026, el top 5 de CMS a nivel mundial es: Puesto CMS Cuota 1 WordPress 58,8 % 2 Shopify 7,8 % 3 Wix 6,2 % 4 Squarespace 3,5 % 5 Joomla 1,6 % CMS dinámico frente a SSG La gran diferencia es cuándo se genera el HTML: en un SSG ya está creado antes de recibir las visitas; en un CMS dinámico se genera cuando llega la petición. Aspecto CMS dinámico Generador estático Forma de crear contenidos Desde un panel web: se escribe el título y el texto, se añaden imágenes y se pulsa «Publicar» Escribiendo archivos de texto (normalmente Markdown) que se combinan con plantillas Base de datos Sí, el contenido se guarda en una base de datos (por ejemplo, MySQL) No, el contenido está en archivos Generación del HTML En el momento de la petición, cada vez que alguien visita la página Antes de las visitas, durante el proceso de build Servidor necesario Servidor que ejecute el CMS (por ejemplo, PHP) y la base de datos Solo un servidor o hosting que entregue archivos estáticos Panel de administración Sí, viene incluido No de serie; se trabaja con archivos y un editor de código Conocimientos técnicos Bajos; pensado para usuarios sin experiencia técnica Medios: Markdown, terminal, plantillas y Git Seguridad Más expuesto (base de datos, plugins, panel de acceso); necesita actualizaciones frecuentes Menos superficie de ataque, porque no hay base de datos ni código ejecutándose en el servidor Rendimiento Depende del servidor, ya que cada visita genera la página (mejora con caché) Muy alto, porque se entregan archivos ya creados Actualización del contenido Inmediata desde el panel Hay que editar el archivo, volver a generar el sitio y publicarlo Publicación Instalando el CMS en un hosting con PHP y base de datos Subiendo los archivos generados a un hosting estático (GitHub Pages, Netlify…) Ejemplos WordPress, Joomla, Drupal Jekyll, Hugo, Astro Puedes ver la explicación completa de los generadores de sitios estáticos en el documento ssg.md. Vídeo explicativo Vídeo de menos de 5 minutos: Qué es un CMS y para qué sirve (Explicado en 2 minutos)]]></summary></entry><entry><title type="html">Ssg</title><link href="http://0.0.0.0:4000/2026/12/09/ssg.html" rel="alternate" type="text/html" title="Ssg" /><published>2026-12-09T00:00:00+00:00</published><updated>2026-12-09T00:00:00+00:00</updated><id>http://0.0.0.0:4000/2026/12/09/ssg</id><content type="html" xml:base="http://0.0.0.0:4000/2026/12/09/ssg.html"><![CDATA[<h1 id="generadores-de-sitios-estáticos-ssg">Generadores de sitios estáticos (SSG)</h1>
+
+<blockquote>
+  <p><strong>Autor:</strong> Jacinto Rodríguez<br />
+<strong>Actividad:</strong> CMS, SSG y Markdown</p>
+</blockquote>
+
+<p>← <a href="cms.md">Volver a cms.md</a></p>
+
+<hr />
+
+<h2 id="índice">Índice</h2>
+
+<ol>
+  <li><a href="#qué-es-un-ssg">¿Qué es un SSG?</a></li>
+  <li><a href="#archivos-de-partida">Archivos de partida</a></li>
+  <li><a href="#cómo-funciona">¿Cómo funciona?</a></li>
+  <li><a href="#ventajas-e-inconvenientes">Ventajas e inconvenientes</a></li>
+  <li><a href="#comparativa-jekyll-hugo-y-astro">Comparativa: Jekyll, Hugo y Astro</a></li>
+  <li><a href="#vídeo-explicativo">Vídeo explicativo</a></li>
+</ol>
+
+<hr />
+
+<h2 id="qué-es-un-ssg">¿Qué es un SSG?</h2>
+
+<p>Un <strong>generador de sitios estáticos</strong> o <strong><em>SSG</em></strong> (<em>Static Site Generator</em>) es una herramienta que automatiza la creación de sitios web a partir de archivos de contenido, plantillas y archivos de configuración, y crea los archivos HTML por nosotros.</p>
+
+<blockquote>
+  <p>En resumen: nosotros preparamos el contenido y las plantillas, y el SSG genera las páginas HTML finales.</p>
+</blockquote>
+
+<h3 id="para-qué-sirve">¿Para qué sirve?</h3>
+
+<p>Facilita la administración de una web y su contenido. Solo tenemos que cambiar el <strong>contenido</strong>, ya que la plantilla mantiene un diseño uniforme y el SSG se encarga de aplicar los cambios a toda la web.</p>
+
+<h2 id="archivos-de-partida">Archivos de partida</h2>
+
+<p>Para usar un SSG necesitamos tres cosas diferenciadas:</p>
+
+<ol>
+  <li><strong>Contenido</strong>
+    <ul>
+      <li>Normalmente en Markdown (<code class="language-plaintext highlighter-rouge">.md</code>), un formato de texto que permite escribir sin preocuparse de las etiquetas HTML.</li>
+    </ul>
+  </li>
+  <li><strong>Plantillas</strong>
+    <ul>
+      <li>Definen la estructura de la página. Son como un <em>molde</em>: siempre la misma estructura, pero con distinto contenido.</li>
+    </ul>
+  </li>
+  <li><strong>Configuración</strong>
+    <ul>
+      <li>Datos generales del sitio: título, idioma, URL, etc.</li>
+    </ul>
+  </li>
+</ol>
+
+<blockquote>
+  <p>💡 Si tuviésemos <strong>500 archivos HTML</strong> escritos a mano y quisiéramos cambiar el pie de página, tendríamos que editar los 500. Con una plantilla, se cambia <strong>en un solo sitio</strong>.</p>
+</blockquote>
+
+<p>Ejemplo de archivo de contenido en Markdown con su cabecera de configuración (<em>front matter</em>):</p>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
+<span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Mi</span><span class="nv"> </span><span class="s">primera</span><span class="nv"> </span><span class="s">entrada"</span>
+<span class="na">date</span><span class="pi">:</span> <span class="s">2026-10-05</span>
+<span class="na">layout</span><span class="pi">:</span> <span class="s">post</span>
+<span class="nn">---</span>
+
+<span class="gh"># Hola mundo</span>
+
+Este es el contenido de <span class="gs">**mi entrada**</span>.
+</code></pre></div></div>
+
+<h2 id="cómo-funciona">¿Cómo funciona?</h2>
+
+<p>El generador lee el contenido y las plantillas, los <strong>combina</strong> y crea los archivos que el navegador puede interpretar.</p>
+
+<p><img src="img/proceso_ssg.png" alt="Funcionamiento de un SSG" /></p>
+
+<h3 id="en-qué-momento-se-genera-el-html">¿En qué momento se genera el HTML?</h3>
+
+<p>El HTML se genera <strong>previamente</strong>, durante el proceso de <em>build</em>. Cuando el usuario visita la página, el servidor solo entrega el archivo HTML que ya estaba creado.</p>
+
+<h2 id="ventajas-e-inconvenientes">Ventajas e inconvenientes</h2>
+
+<p>Frente a crear y mantener una web directamente con HTML:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">✅ Ventajas</th>
+      <th style="text-align: left">❌ Inconvenientes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Fácil mantenimiento de sitios con muchas páginas</td>
+      <td style="text-align: left">Complejidad innecesaria para sitios pequeños</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Separa contenido y diseño</td>
+      <td style="text-align: left">Cada cambio exige volver a generar el sitio</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Reutiliza componentes y automatiza tareas</td>
+      <td style="text-align: left">Las funciones dinámicas requieren tecnologías adicionales</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Compatible con control de versiones (Git)</td>
+      <td style="text-align: left">Requiere conocimientos técnicos básicos</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Muy rápido y menos expuesto a ataques</td>
+      <td style="text-align: left"> </td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="comparativa-jekyll-hugo-y-astro">Comparativa: Jekyll, Hugo y Astro</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Aspecto</th>
+      <th style="text-align: center">Jekyll</th>
+      <th style="text-align: center">Hugo</th>
+      <th style="text-align: center">Astro</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">Lenguaje principal</td>
+      <td style="text-align: center">Ruby</td>
+      <td style="text-align: center">Go</td>
+      <td style="text-align: center">JavaScript / TypeScript (Node.js)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Formato del contenido</td>
+      <td style="text-align: center">Markdown + HTML</td>
+      <td style="text-align: center">Markdown + HTML/plantillas</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">.astro</code>, Markdown/MDX + HTML</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Instalación</td>
+      <td style="text-align: center">Ruby + Jekyll y dependencias</td>
+      <td style="text-align: center">Un único ejecutable (p. ej., con <code class="language-plaintext highlighter-rouge">winget</code>)</td>
+      <td style="text-align: center">Proyecto Node.js (npm)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Funcionamiento básico</td>
+      <td style="text-align: center">Contenido + plantilla → HTML</td>
+      <td style="text-align: center">Contenido + plantilla → HTML</td>
+      <td style="text-align: center">Contenido + plantilla → HTML; admite renderizado bajo demanda</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Usos habituales</td>
+      <td style="text-align: center">Blogs, documentación</td>
+      <td style="text-align: center">Blogs, documentación, sitios grandes</td>
+      <td style="text-align: center">Blogs, portfolios, documentación, webs modernas</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Ventajas</td>
+      <td style="text-align: center">Maduro y sencillo</td>
+      <td style="text-align: center">Generación muy rápida, ejecutable independiente</td>
+      <td style="text-align: center">Flexible, componentes e integraciones modernas</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Inconvenientes</td>
+      <td style="text-align: center">Depende de tener Ruby instalado</td>
+      <td style="text-align: center">Sistema de plantillas propio que hay que aprender</td>
+      <td style="text-align: center">Más conceptos de JavaScript</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">¿GitHub Pages?</td>
+      <td style="text-align: center">Sí</td>
+      <td style="text-align: center">Sí</td>
+      <td style="text-align: center">Sí</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="conclusiones">Conclusiones</h3>
+
+<ul>
+  <li><strong>Jekyll</strong>: buena opción si se quiere algo <em>clásico</em> y con integración directa en GitHub Pages.</li>
+  <li><strong>Hugo</strong>: ideal cuando la <strong>velocidad</strong> de generación es importante o el sitio es muy grande.</li>
+  <li><strong>Astro</strong>: la más <em>moderna</em>; recomendable si ya se conoce JavaScript.</li>
+</ul>
+
+<h2 id="vídeo-explicativo">Vídeo explicativo</h2>
+
+<p>Vídeo de menos de 5 minutos: <a href="https://www.youtube.com/watch?v=0RKpf3rK57I">Hugo in 100 Seconds</a></p>
+
+<p><a href="https://www.youtube.com/watch?v=0RKpf3rK57I"><img src="https://img.youtube.com/vi/0RKpf3rK57I/0.jpg" alt="Vídeo: Hugo in 100 Seconds" /></a></p>
+
+<hr />]]></content><author><name></name></author><summary type="html"><![CDATA[Generadores de sitios estáticos (SSG) Autor: Jacinto Rodríguez Actividad: CMS, SSG y Markdown ← Volver a cms.md Índice ¿Qué es un SSG? Archivos de partida ¿Cómo funciona? Ventajas e inconvenientes Comparativa: Jekyll, Hugo y Astro Vídeo explicativo ¿Qué es un SSG? Un generador de sitios estáticos o SSG (Static Site Generator) es una herramienta que automatiza la creación de sitios web a partir de archivos de contenido, plantillas y archivos de configuración, y crea los archivos HTML por nosotros. En resumen: nosotros preparamos el contenido y las plantillas, y el SSG genera las páginas HTML finales. ¿Para qué sirve? Facilita la administración de una web y su contenido. Solo tenemos que cambiar el contenido, ya que la plantilla mantiene un diseño uniforme y el SSG se encarga de aplicar los cambios a toda la web. Archivos de partida Para usar un SSG necesitamos tres cosas diferenciadas: Contenido Normalmente en Markdown (.md), un formato de texto que permite escribir sin preocuparse de las etiquetas HTML. Plantillas Definen la estructura de la página. Son como un molde: siempre la misma estructura, pero con distinto contenido. Configuración Datos generales del sitio: título, idioma, URL, etc. 💡 Si tuviésemos 500 archivos HTML escritos a mano y quisiéramos cambiar el pie de página, tendríamos que editar los 500. Con una plantilla, se cambia en un solo sitio. Ejemplo de archivo de contenido en Markdown con su cabecera de configuración (front matter): --- title: "Mi primera entrada" date: 2026-10-05 layout: post --- # Hola mundo Este es el contenido de **mi entrada**. ¿Cómo funciona? El generador lee el contenido y las plantillas, los combina y crea los archivos que el navegador puede interpretar. ¿En qué momento se genera el HTML? El HTML se genera previamente, durante el proceso de build. Cuando el usuario visita la página, el servidor solo entrega el archivo HTML que ya estaba creado. Ventajas e inconvenientes Frente a crear y mantener una web directamente con HTML: ✅ Ventajas ❌ Inconvenientes Fácil mantenimiento de sitios con muchas páginas Complejidad innecesaria para sitios pequeños Separa contenido y diseño Cada cambio exige volver a generar el sitio Reutiliza componentes y automatiza tareas Las funciones dinámicas requieren tecnologías adicionales Compatible con control de versiones (Git) Requiere conocimientos técnicos básicos Muy rápido y menos expuesto a ataques   Comparativa: Jekyll, Hugo y Astro Aspecto Jekyll Hugo Astro Lenguaje principal Ruby Go JavaScript / TypeScript (Node.js) Formato del contenido Markdown + HTML Markdown + HTML/plantillas .astro, Markdown/MDX + HTML Instalación Ruby + Jekyll y dependencias Un único ejecutable (p. ej., con winget) Proyecto Node.js (npm) Funcionamiento básico Contenido + plantilla → HTML Contenido + plantilla → HTML Contenido + plantilla → HTML; admite renderizado bajo demanda Usos habituales Blogs, documentación Blogs, documentación, sitios grandes Blogs, portfolios, documentación, webs modernas Ventajas Maduro y sencillo Generación muy rápida, ejecutable independiente Flexible, componentes e integraciones modernas Inconvenientes Depende de tener Ruby instalado Sistema de plantillas propio que hay que aprender Más conceptos de JavaScript ¿GitHub Pages? Sí Sí Sí Conclusiones Jekyll: buena opción si se quiere algo clásico y con integración directa en GitHub Pages. Hugo: ideal cuando la velocidad de generación es importante o el sitio es muy grande. Astro: la más moderna; recomendable si ya se conoce JavaScript. Vídeo explicativo Vídeo de menos de 5 minutos: Hugo in 100 Seconds]]></summary></entry></feed>

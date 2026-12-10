@@ -1,0 +1,276 @@
+<h1 id="gestores-de-contenido-cms">Gestores de contenido (CMS)</h1>
+
+<blockquote>
+  <p><strong>Autor:</strong> Jacinto Rodríguez<br />
+<strong>Actividad:</strong> CMS, SSG y Markdown</p>
+</blockquote>
+
+<hr />
+
+<h2 id="índice">Índice</h2>
+
+<ol>
+  <li><a href="#qué-es-un-cms">¿Qué es un CMS?</a></li>
+  <li><a href="#cómo-funciona">¿Cómo funciona?</a></li>
+  <li><a href="#ventajas-e-inconvenientes">Ventajas e inconvenientes</a></li>
+  <li><a href="#tipos-de-cms-y-ejemplos">Tipos de CMS y ejemplos</a></li>
+  <li><a href="#los-cms-más-usados">Los CMS más usados</a></li>
+  <li><a href="#cms-dinámico-frente-a-ssg">CMS dinámico frente a SSG</a></li>
+  <li><a href="#vídeo-explicativo">Vídeo explicativo</a></li>
+</ol>
+
+<hr />
+
+<h2 id="qué-es-un-cms">¿Qué es un CMS?</h2>
+
+<p><strong>CMS</strong> significa <em>Content Management System</em>, es decir, <strong><em>Sistema de Gestión de Contenidos</em></strong>.</p>
+
+<p>Es un software que permite <strong>crear, modificar, organizar y publicar</strong> contenido en una web mediante una <em>interfaz de administración</em>, sin necesidad de escribir el código HTML directamente.</p>
+
+<h3 id="para-qué-sirve">¿Para qué sirve?</h3>
+
+<p>Sirve para administrar una web y su contenido de una manera más sencilla: el CMS se encarga de gestionar todo ese contenido por nosotros.</p>
+
+<h2 id="cómo-funciona">¿Cómo funciona?</h2>
+
+<p>Los contenidos son lo que queremos mostrar a los visitantes. El proceso habitual es:</p>
+
+<ol>
+  <li>Escribimos el <strong>título</strong> y el <strong>texto</strong>.</li>
+  <li>Añadimos una imagen.</li>
+  <li>Pulsamos el botón <code class="language-plaintext highlighter-rouge">Publicar</code>.</li>
+  <li>El CMS:
+    <ul>
+      <li>guarda la información en una <strong>base de datos</strong>,</li>
+      <li>y la muestra en la web cuando alguien la visita.</li>
+    </ul>
+  </li>
+</ol>
+
+<p>Además de crearlos, desde el panel también se pueden:</p>
+
+<ul>
+  <li>Modificar</li>
+  <li>Organizar</li>
+  <li>Publicar</li>
+  <li>Eliminar</li>
+</ul>
+
+<p><img src="img/proceso_cms.png" alt="Funcionamiento de un CMS dinámico" /></p>
+
+<p>De forma muy simplificada, lo que hace un CMS como WordPress cuando llega una visita se parece a esto (pseudocódigo en PHP):</p>
+
+<div class="language-php highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">&lt;?php</span>
+<span class="c1">// El HTML se genera en el momento de la petición</span>
+<span class="nv">$entrada</span> <span class="o">=</span> <span class="nv">$db</span><span class="o">-&gt;</span><span class="nf">query</span><span class="p">(</span><span class="s2">"SELECT titulo, texto FROM entradas WHERE id = 1"</span><span class="p">);</span>
+<span class="k">echo</span> <span class="s2">"&lt;h1&gt;"</span> <span class="mf">.</span> <span class="nv">$entrada</span><span class="p">[</span><span class="s1">'titulo'</span><span class="p">]</span> <span class="mf">.</span> <span class="s2">"&lt;/h1&gt;"</span><span class="p">;</span>
+<span class="k">echo</span> <span class="s2">"&lt;p&gt;"</span> <span class="mf">.</span> <span class="nv">$entrada</span><span class="p">[</span><span class="s1">'texto'</span><span class="p">]</span> <span class="mf">.</span> <span class="s2">"&lt;/p&gt;"</span><span class="p">;</span>
+<span class="cp">?&gt;</span>
+</code></pre></div></div>
+
+<h2 id="ventajas-e-inconvenientes">Ventajas e inconvenientes</h2>
+
+<h3 id="ventajas">Ventajas</h3>
+
+<ul>
+  <li><strong>Velocidad</strong> de desarrollo y mantenimiento.</li>
+  <li>Muchos son de <strong>código abierto</strong>.</li>
+  <li>Funcionalidades avanzadas: formularios, mapas, calendario de eventos, etc.</li>
+  <li>Fáciles de usar para personas con poca o ninguna habilidad técnica.</li>
+  <li>Reducen costes: cuando los usuarios aprenden a usarlo, se desenvuelven solos y se necesita menos asistencia técnica.</li>
+  <li>Disponen de una gran comunidad, que les da <em>robustez</em> y <em>fiabilidad</em>.</li>
+</ul>
+
+<h3 id="inconvenientes">Inconvenientes</h3>
+
+<ul>
+  <li><strong>Costes de implementación</strong> para adaptarlo a las necesidades del usuario (plugins, temas, etc.).</li>
+  <li>Consumo de <strong>recursos del servidor</strong>, que en casos extremos puede provocar su caída.</li>
+  <li>Si los usuarios no aprenden los conceptos básicos del CMS, su uso no es eficiente y puede hacer falta contratar ayuda técnica.</li>
+  <li><strong>Mantenimiento:</strong> si no se actualiza periódicamente, pueden aparecer graves vulnerabilidades de seguridad.</li>
+  <li><strong>Soporte técnico:</strong> en plataformas mantenidas por la comunidad hay que confiar en foros y documentación.</li>
+</ul>
+
+<h2 id="tipos-de-cms-y-ejemplos">Tipos de CMS y ejemplos</h2>
+
+<p>Los CMS se clasifican según su <strong>propósito</strong>, su <strong>licencia</strong> y su <strong>arquitectura</strong>.</p>
+
+<h3 id="según-su-propósito">Según su propósito</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Propósito</th>
+      <th style="text-align: left">Descripción</th>
+      <th style="text-align: left">Ejemplos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">General</td>
+      <td style="text-align: left">Priorizan la facilidad para publicar texto, imágenes y vídeo</td>
+      <td style="text-align: left">WordPress, Joomla, Drupal</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Comercio electrónico</td>
+      <td style="text-align: left">Tiendas online con pasarela de pago, inventario, envíos y carrito</td>
+      <td style="text-align: left">Shopify, PrestaShop, Magento/Adobe Commerce</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Educación</td>
+      <td style="text-align: left">Cursos online, alumnos, calificaciones y material</td>
+      <td style="text-align: left">Moodle</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">Foros y comunidades</td>
+      <td style="text-align: left">Hilos de discusión, perfiles, reputación y moderación</td>
+      <td style="text-align: left">Discourse, phpBB</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="según-su-arquitectura">Según su arquitectura</h3>
+
+<h4 id="monolítico-tradicional-o-acoplado">Monolítico (tradicional o acoplado)</h4>
+
+<p>Une el <em>backend</em> y el <em>frontend</em> en un solo sistema. Ejemplos: <strong>WordPress</strong>, <strong>Joomla</strong>, <strong>Drupal</strong>.</p>
+
+<h4 id="desacoplado">Desacoplado</h4>
+
+<p>Separa el <em>backend</em> del <em>frontend</em>, pero incluye una capa de presentación predeterminada. Ejemplos: <strong>Magnolia</strong>, <strong>Drupal desacoplado</strong> (por ejemplo, con Acquia).</p>
+
+<h4 id="headless">Headless</h4>
+
+<p>Elimina por completo la capa visual: solo almacena la información de forma estructurada y la distribuye mediante <strong>APIs</strong> a cualquier dispositivo. Ejemplos: <strong>Strapi</strong>, <strong>Sanity</strong>, <strong>Contentful</strong>.</p>
+
+<h5 id="resumen-de-arquitecturas">Resumen de arquitecturas</h5>
+
+<ul class="task-list">
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" checked="checked" />Monolítico → backend + frontend juntos</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" checked="checked" />Desacoplado → separados, con frontend incluido</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" checked="checked" />Headless → solo backend + API</li>
+</ul>
+
+<h2 id="los-cms-más-usados">Los CMS más usados</h2>
+
+<p>Según <strong>W3Techs</strong>[^1], consultado el 16 de septiembre de 2026, el top 5 de CMS a nivel mundial es:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Puesto</th>
+      <th style="text-align: left">CMS</th>
+      <th style="text-align: right">Cuota</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">1</td>
+      <td style="text-align: left">WordPress</td>
+      <td style="text-align: right">58,8 %</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">2</td>
+      <td style="text-align: left">Shopify</td>
+      <td style="text-align: right">7,8 %</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">3</td>
+      <td style="text-align: left">Wix</td>
+      <td style="text-align: right">6,2 %</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">4</td>
+      <td style="text-align: left">Squarespace</td>
+      <td style="text-align: right">3,5 %</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">5</td>
+      <td style="text-align: left">Joomla</td>
+      <td style="text-align: right">1,6 %</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><img src="img/cuota_cms.png" alt="Top 5 CMS más usados" /></p>
+
+<h2 id="cms-dinámico-frente-a-ssg">CMS dinámico frente a SSG</h2>
+
+<p>La gran diferencia es <strong>cuándo se genera el HTML</strong>: en un SSG ya está creado antes de recibir las visitas; en un CMS dinámico se genera cuando llega la petición.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Aspecto</th>
+      <th style="text-align: left">CMS dinámico</th>
+      <th style="text-align: left">Generador estático</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Forma de crear contenidos</strong></td>
+      <td style="text-align: left">Desde un panel web: se escribe el título y el texto, se añaden imágenes y se pulsa «Publicar»</td>
+      <td style="text-align: left">Escribiendo archivos de texto (normalmente Markdown) que se combinan con plantillas</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Base de datos</strong></td>
+      <td style="text-align: left">Sí, el contenido se guarda en una base de datos (por ejemplo, MySQL)</td>
+      <td style="text-align: left">No, el contenido está en archivos</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Generación del HTML</strong></td>
+      <td style="text-align: left">En el momento de la petición, cada vez que alguien visita la página</td>
+      <td style="text-align: left">Antes de las visitas, durante el proceso de <em>build</em></td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Servidor necesario</strong></td>
+      <td style="text-align: left">Servidor que ejecute el CMS (por ejemplo, PHP) y la base de datos</td>
+      <td style="text-align: left">Solo un servidor o <em>hosting</em> que entregue archivos estáticos</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Panel de administración</strong></td>
+      <td style="text-align: left">Sí, viene incluido</td>
+      <td style="text-align: left">No de serie; se trabaja con archivos y un editor de código</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Conocimientos técnicos</strong></td>
+      <td style="text-align: left">Bajos; pensado para usuarios sin experiencia técnica</td>
+      <td style="text-align: left">Medios: Markdown, terminal, plantillas y Git</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Seguridad</strong></td>
+      <td style="text-align: left">Más expuesto (base de datos, plugins, panel de acceso); necesita actualizaciones frecuentes</td>
+      <td style="text-align: left">Menos superficie de ataque, porque no hay base de datos ni código ejecutándose en el servidor</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Rendimiento</strong></td>
+      <td style="text-align: left">Depende del servidor, ya que cada visita genera la página (mejora con caché)</td>
+      <td style="text-align: left">Muy alto, porque se entregan archivos ya creados</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Actualización del contenido</strong></td>
+      <td style="text-align: left">Inmediata desde el panel</td>
+      <td style="text-align: left">Hay que editar el archivo, volver a generar el sitio y publicarlo</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Publicación</strong></td>
+      <td style="text-align: left">Instalando el CMS en un <em>hosting</em> con PHP y base de datos</td>
+      <td style="text-align: left">Subiendo los archivos generados a un <em>hosting</em> estático (GitHub Pages, Netlify…)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Ejemplos</strong></td>
+      <td style="text-align: left">WordPress, Joomla, Drupal</td>
+      <td style="text-align: left">Jekyll, Hugo, Astro</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Puedes ver la explicación completa de los generadores de sitios estáticos en el documento <a href="ssg.md">ssg.md</a>.</p>
+
+<h2 id="vídeo-explicativo">Vídeo explicativo</h2>
+
+<p>Vídeo de menos de 5 minutos: <a href="https://www.youtube.com/watch?v=sSh5AAmItN0">Qué es un CMS y para qué sirve (Explicado en 2 minutos)</a></p>
+
+<p><a href="https://www.youtube.com/watch?v=sSh5AAmItN0"><img src="https://img.youtube.com/vi/sSh5AAmItN0/0.jpg" alt="Vídeo: Qué es un CMS" /></a></p>
+
+<hr />
