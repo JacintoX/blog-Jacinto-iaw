@@ -17,7 +17,7 @@ title: Mi blog sobre IAW
 email: jrodriguezl@student.planetafp.es
 description: >- # this means to ignore newlines until "baseurl:"
   Este blog lo he creado para la práctica de IAW y tener una base para estudiar, gracias profe Patricia!!.
-baseurl: "/blog-Jacinto-iaw" # the subpath of your site, e.g. /blog
+baseurl: "/blog-Jacinto-iaw/index.html" # the subpath of your site, e.g. /blog
 url: "https://jacintox.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: jekyllrb
 github_username:  jekyll
